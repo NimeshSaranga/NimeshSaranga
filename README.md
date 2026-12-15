@@ -45,6 +45,11 @@ I'm Nimesh Saranga, an Information Technology undergraduate at The Open Universi
 <br clear="right" />
 
 ## 🛠️ Tech Stack
+
+![Github Banner](https://github.com/Jaydeep-Yadav/Jaydeep-Yadav/blob/main/banner.png)
+
+<br>
+
 <p align="center"><i>Technologies I use to learn, build, and ship software.</i></p>
 
 <div align="center">
