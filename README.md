@@ -46,11 +46,9 @@ I'm Nimesh Saranga, an Information Technology undergraduate at The Open Universi
 
 ## 🛠️ Tech Stack
 
-![Github Banner](https://github.com/Jaydeep-Yadav/Jaydeep-Yadav/blob/main/banner.png)
-
-<br>
-
 <p align="center"><i>Technologies I use to learn, build, and ship software.</i></p>
+
+![Github Banner](https://github.com/Jaydeep-Yadav/Jaydeep-Yadav/blob/main/banner.png)
 
 <div align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -62,6 +60,7 @@ I'm Nimesh Saranga, an Information Technology undergraduate at The Open Universi
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL" />
 </div>
+
 <br clear="right" />
 
 <details>
