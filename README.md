@@ -155,7 +155,17 @@ I'm Nimesh Saranga, an Information Technology undergraduate at The Open Universi
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
 </picture>
 
-<p align="center"><a href="https://www.buymeacoffee.com/Nimeshsaranga" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/Nimeshsaranga" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png"
+      alt="Buy Me a Coffee"
+      height="50"
+      width="210"
+    />
+  </a>
+</p>
 
 <!-- FOOTER -->
 <div align="center">
